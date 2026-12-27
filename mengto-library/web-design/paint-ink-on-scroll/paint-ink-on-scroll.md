@@ -32,6 +32,6 @@ Check slow entry, a fast jump past the drawing, reverse scrolling and a mid-anim
 
 ## Run the example
 
-From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](demo/preview.jpg) and [recreation prompts](demo/PROMPT.md).
+From this skill folder, run `python3 -m http.server 4173 --bind localhost -d demo` and open [the local demo](http://localhost:4173/). The demo runs without a build or remote assets. See the [preview](demo/preview.jpg) and [recreation prompts](demo/PROMPT.md).
 
 Adapted from the Stillhertz landing page. Keep the host project's typography, subject and layout. Bring over only the relevant technique. The sample is a single page. For a routed application, cancel animation frames, remove listeners, disconnect observers and dispose GPU resources on unmount.
